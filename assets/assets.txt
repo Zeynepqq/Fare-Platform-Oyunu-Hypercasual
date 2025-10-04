@@ -1,0 +1,17 @@
+alt.png
+alt2.png
+arkpln.png
+arkpln2.png
+fare_sag.png
+fare_sol.png
+jump_button.png
+left_button.png
+menu.png
+oyunmuziki.mp3
+peynir.png
+platform.png
+platform2.png
+right_button.png
+tekrar_dene.png
+yemee.mp3
+yenii_level.png
